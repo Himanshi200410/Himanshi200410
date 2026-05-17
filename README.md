@@ -2,6 +2,7 @@
 
 Final-year B.Tech student in Electronics & Telecommunication at Government College of Engineering, Nagpur.  
 I build full-stack web applications and have hands-on experience bridging hardware and software through IoT projects.  
+I enjoy building full-stack web applications and working on projects that combine software with practical problem solving.
 Seeking fresher / graduate trainee roles in software development.
 
 ---
